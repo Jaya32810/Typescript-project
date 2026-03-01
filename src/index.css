@@ -1,0 +1,60 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+display: flex;
+justify-content: space-between;
+padding: 15px;
+background: violet;
+}
+
+
+.navbar a {
+color: white;
+margin: 0 10px;
+text-decoration: none;
+}
+
+
+.page {
+padding: 20px;
+text-align: center;
+}
+
+
+.form {
+display: flex;
+flex-direction: column;
+max-width: 300px;
+margin: auto;
+}
+
+
+.form input,
+.form textarea {
+margin: 8px 0;
+padding: 8px;
+}
+
+
+.footer {
+text-align: center;
+padding: 10px;
+background: #f1f1f1;
+}
+
+
+@media (max-width: 600px) {
+.nav-links {
+display: flex;
+flex-direction: column;
+}
+}
+.logo-img {
+  height: 100px;
+  width: 100px;
+  object-fit: contain;
+}

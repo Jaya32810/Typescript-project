@@ -1,0 +1,6 @@
+Feature	                JavaScript	   TypeScript
+Type System	        Dynamic typing	   Static typing
+Type Checking	        Runtime	           Compile time
+Allows changing types?	Yes	               No
+Error Detection	        Late (runtime)	   Early (compile time)
+Large Project Safety	Less safe	    More safe
